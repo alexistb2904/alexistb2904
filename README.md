@@ -100,7 +100,7 @@ const alexis = {
       <p align="center">
         <a href="https://github.com/alexistb2904/readme-studio"><strong>Repository</strong></a>
         ·
-        <a href="https://alexistb2904.github.io/readme-studio/"><strong>Live app</strong></a>
+        <a href="https://readme.alexistb.com"><strong>Live app</strong></a>
       </p>
     </td>
   </tr>
@@ -119,7 +119,7 @@ const alexis = {
         <img src="https://img.shields.io/badge/GSAP-21262d?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
       </p>
       <p align="center">
-        <a href="https://alexistb2904.vercel.app/"><strong>Live</strong></a>
+        <a href="https://alexistb.com/"><strong>Live</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
