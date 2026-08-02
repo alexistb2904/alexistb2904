@@ -88,19 +88,19 @@ const alexis = {
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">S&amp;box API Tools</h3>
-      <p align="center">A VS Code extension for productive S&amp;box development.</p>
+      <h3 align="center">README Studio</h3>
+      <p align="center">A fully local tool to create beautiful readme</p>
       <p>
-        API-aware completions, diagnostics, hover documentation, snippets and
-        workspace validation for C# projects built with the S&amp;box game engine.
+        README Studio is a local-first visual editor for creating polished GitHub profile READMEs. Assemble components with drag and drop, customize their content, inspect the GitHub-style preview, then copy or download the generated Markdown.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/VS%20Code-21262d?style=flat-square&logo=visualstudiocode&logoColor=23A9F2" alt="Visual Studio Code" />
-        <img src="https://img.shields.io/badge/C%23-21262d?style=flat-square&logo=sharp&logoColor=9B4F96" alt="C Sharp" />
+        <img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       </p>
       <p align="center">
-        <a href="https://github.com/alexistb2904/sbox-vscode-extension"><strong>Repository</strong></a>
+        <a href="https://github.com/alexistb2904/readme-studio"><strong>Repository</strong></a>
+        ·
+        <a href="https://alexistb2904.github.io/readme-studio/"><strong>Live app</strong></a>
       </p>
     </td>
   </tr>
