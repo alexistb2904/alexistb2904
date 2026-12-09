@@ -131,21 +131,10 @@ As an EPITA student, I wanted to check my timetable without digging through the 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=alexistb2904&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=ff7b72&amp;point=ff7b72&amp;area=true&amp;area_color=ff7b72&amp;hide_border=true&amp;hide_title=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexistb2904&amp;bg_color=ffffff&amp;color=24292f&amp;line=b42318&amp;point=b42318&amp;area=true&amp;area_color=b42318&amp;hide_border=true&amp;hide_title=true" width="100%" alt="Recent GitHub contribution activity" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://yourinsights.vercel.app/api/insight?username=alexistb2904&amp;theme=github_dark&amp;graph=true&amp;languages=true&amp;streak=true&amp;stats=true&amp;header=true&amp;summary=true&amp;profile=false&amp;border=false" />
+    <img src="https://yourinsights.vercel.app/api/insight?username=alexistb2904&amp;theme=github_light&amp;graph=true&amp;languages=true&amp;streak=true&amp;stats=true&amp;header=true&amp;summary=true&amp;profile=false&amp;border=false" width="100%" alt="GitHub Insights: contributions, statistics, programming languages and contribution streaks" />
   </picture>
 </p>
-
-<details>
-  <summary>Contribution streak</summary>
-  <br />
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=alexistb2904&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=ff7b72&amp;fire=ff7b72&amp;currStreakLabel=ff7b72" />
-      <img src="https://streak-stats.demolab.com?user=alexistb2904&amp;theme=default&amp;hide_border=true&amp;ring=b42318&amp;fire=b42318&amp;currStreakLabel=b42318" alt="GitHub contribution streak" />
-    </picture>
-  </p>
-</details>
 
 ## Get in touch
 
