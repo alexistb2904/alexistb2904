@@ -1,74 +1,154 @@
-<!-- Generated SVGs are stored in assets/. See scripts/ and the profile workflow. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Alexis Thierry-Bellefond, full-stack developer and engineering student at EPITA, working at AXA">
-</picture>
+<div align="center">
+  <a href="https://alexistb.com/">
+    <img src="https://avatars.githubusercontent.com/u/59259007?v=4" width="96" alt="Alexis Thierry-Bellefond" />
+  </a>
+  <h1>Alexis Thierry-Bellefond</h1>
+  <p><strong>Full-stack developer · Software engineering student</strong></p>
+  <p>EPITA · AXA · France</p>
+  <p>I build software for the things I do every day, from controlling my PC with a smart display to making student life a little easier.</p>
+  <p>
+    <a href="https://alexistb.com/"><img src="https://img.shields.io/badge/Portfolio-B42318?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Visit my portfolio" /></a>
+    <a href="https://www.linkedin.com/in/alexistb/"><img src="https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:alexistb2904@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  </p>
+  <p>
+    <a href="https://github.com/alexistb2904?tab=followers"><img src="https://img.shields.io/github/followers/alexistb2904?style=flat&label=Followers&labelColor=24292f&color=B42318" alt="GitHub followers" /></a>
+    <img src="https://komarev.com/ghpvc/?username=alexistb2904&style=flat&label=Profile%20views&labelColor=24292f&color=B42318" alt="Profile views" />
+    <a href="https://codetime.dev"><img src="https://shields.jannchie.com/endpoint?style=flat&labelColor=24292f&color=B42318&url=https%3A%2F%2Fapi.codetime.dev%2Fv3%2Fusers%2Fshield%3Fuid%3D18978" alt="CodeTime coding time" /></a>
+  </p>
+</div>
 
-I'm **Alexis Thierry-Bellefond**. I'm studying software engineering at **EPITA** while working as a full-stack developer at **AXA**. I like building tools I would use myself, from desktop controls to apps for students. I work across interfaces, APIs and self-hosted infrastructure.
+## About me
 
-[Portfolio](https://alexistb.com/) · [Email](mailto:alexistb2904@gmail.com) · [All repositories](https://github.com/alexistb2904?tab=repositories)
+I'm studying software engineering at **EPITA** while working as a full-stack developer at **AXA**. Outside work and school, I build and maintain my own projects, often starting with something I wish already existed.
+
+I enjoy working across the whole application, from the interface to the API and infrastructure. I'm particularly interested in desktop applications, automation, self-hosting and tools that make everyday tasks easier.
 
 ## Selected projects
 
-<a href="https://github.com/alexistb2904/DashHub"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dashhub-dark.svg"><img src="./assets/dashhub-light.svg" width="100%" alt="DashHub, PC control decks. Python, TypeScript and Tauri."></picture></a>
+### [DashHub](https://github.com/alexistb2904/DashHub)
 
-**DashHub** turns a Google Nest Hub, tablet or spare screen into a custom control deck for your PC. Build pages with widgets for music, Discord, OBS, smart home controls and AI coding agents, all on your local network.
+**Turn the screen on your desk into a custom control deck for your PC.**
 
-[Website](https://dashhub.alexistb.com/) · [Live editor](https://dashhub.alexistb.com/demo/editor.html) · [Source](https://github.com/alexistb2904/DashHub) · [Download](https://github.com/alexistb2904/DashHub/releases/latest)
+<a href="https://github.com/alexistb2904/DashHub">
+  <img src="https://raw.githubusercontent.com/alexistb2904/DashHub/main/market/demo/public/media/dashhub-film.webp" width="100%" alt="DashHub on a Google Nest Hub showing Discord, music and audio controls" />
+</a>
 
-<details>
-<summary>See DashHub in action</summary>
-
-![DashHub on two smart displays](https://raw.githubusercontent.com/alexistb2904/DashHub/main/docs/media/hero.webp)
-
-</details>
-
-<a href="https://github.com/alexistb2904/EpiTime"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/epitime-dark.svg"><img src="./assets/epitime-light.svg" width="100%" alt="EpiTime, student life at EPITA. React, Expo and TypeScript."></picture></a>
-
-**EpiTime** is an independent, open-source app for EPITA students. Check your timetable, find a free room, get course reminders and access your grades on mobile. Available on the web, iOS, Android and as a browser extension.
-
-[Web app](https://epitime.epita.it/) · [App Store](https://apps.apple.com/fr/app/epitime/id6822687222) · [Source](https://github.com/alexistb2904/EpiTime) · [Releases](https://github.com/alexistb2904/EpiTime/releases)
+I built DashHub to give the Google Nest Hub a new purpose. It also works on tablets, phones and other screens with a browser, without requiring an account. A visual editor lets you assemble widgets, create profiles and set up automations. You can control music, Discord, OBS, smart home devices and your PC, or follow AI coding agents and respond to permission requests from another screen.
 
 <details>
-<summary>See EpiTime in action</summary>
-
-![EpiTime web application](https://raw.githubusercontent.com/alexistb2904/EpiTime/main/client/public/showcase/web.webp)
-
+  <summary>See the desktop editor</summary>
+  <br />
+  <a href="https://dashhub.alexistb.com/demo/editor.html"><img src="https://raw.githubusercontent.com/alexistb2904/DashHub/main/docs/media/editor.webp" width="100%" alt="Actual DashHub desktop editor with widget library, dashboard preview and player settings" /></a>
 </details>
 
-<a href="https://alexistb.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img src="./assets/portfolio-light.svg" width="100%" alt="Portfolio, creative development. Next.js, GSAP and TypeScript."></picture></a>
+`Python` · `TypeScript` · `Preact` · `Tauri` · `Rust`
 
-My **portfolio** is where I experiment with typography, motion and interactive interfaces.
+<p>
+  <a href="https://github.com/alexistb2904/DashHub/stargazers"><img src="https://img.shields.io/github/stars/alexistb2904/DashHub?style=flat&label=Stars&labelColor=24292f&color=B42318" alt="DashHub stars" /></a>
+  <a href="https://github.com/alexistb2904/DashHub/releases/latest"><img src="https://img.shields.io/github/v/release/alexistb2904/DashHub?style=flat&label=Release&labelColor=24292f&color=B42318" alt="Latest DashHub release" /></a>
+  <a href="https://github.com/alexistb2904/DashHub/releases"><img src="https://img.shields.io/endpoint?style=flat&amp;labelColor=24292f&amp;color=B42318&amp;url=https%3A%2F%2Fdashhub.alexistb.com%2Fapi%2Fv1%2Fbadge%2Fdownloads" alt="DashHub downloads" /></a>
+</p>
 
-[Visit portfolio](https://alexistb.com/) · [Source](https://github.com/alexistb2904/portfolio-2026)
+**[Website](https://dashhub.alexistb.com/)** · [Source code](https://github.com/alexistb2904/DashHub) · [Interactive demo](https://dashhub.alexistb.com/demo/editor.html) · [Download](https://github.com/alexistb2904/DashHub/releases/latest)
 
-<a href="https://workshopressources.fr/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workshop-dark.svg"><img src="./assets/workshop-light.svg" width="100%" alt="WorkshopRessources, game resources and tutorials. PHP, JavaScript and MySQL."></picture></a>
+### [EpiTime](https://github.com/alexistb2904/EpiTime)
 
-**WorkshopRessources** is a library of game resources, decals and tutorials for creators, including Garry's Mod and NovaLife. The PHP version was one of my first full-stack projects.
+**An easier way to keep track of life at EPITA.**
 
-[Website](https://workshopressources.fr/) · [PHP source](https://github.com/alexistb2904/WorkshopRessourcesPHP)
+<a href="https://epitime.epita.it/">
+  <img src="https://raw.githubusercontent.com/alexistb2904/EpiTime/main/client/public/showcase/web.webp" width="100%" alt="EpiTime weekly timetable with course information, group filters and upcoming classes" />
+</a>
 
-## What I work with
+As an EPITA student, I wanted to check my timetable without digging through the school's existing tools. EpiTime brings schedules, room availability, grades, course notes and class reminders together across the web, Android, iOS and browser extensions. It's free, open source and independent of the school.
 
-| Area | Technologies |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python, PHP, C, C#, Lua, Kotlin |
-| Interfaces | React, Preact, Next.js, React Native, Expo, Tauri, GSAP |
-| Backend and data | Node.js, Express, REST APIs, MySQL, MariaDB, Prisma |
-| Infrastructure | Linux, Docker, GitHub Actions, Coolify, NGINX |
-| Design and tooling | Figma, Git, Vite, Storybook |
+`React` · `React Native` · `Expo` · `TypeScript` · `Express` · `Docker`
 
-## Development activity
+<p>
+  <a href="https://github.com/alexistb2904/EpiTime/stargazers"><img src="https://img.shields.io/github/stars/alexistb2904/EpiTime?style=flat&label=Stars&labelColor=24292f&color=B42318" alt="EpiTime stars" /></a>
+  <a href="https://github.com/alexistb2904/EpiTime/releases"><img src="https://img.shields.io/github/v/release/alexistb2904/EpiTime?style=flat&label=Release&labelColor=24292f&color=B42318" alt="Latest EpiTime release" /></a>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img src="./assets/activity-light.svg" width="100%" alt="Daily authored commits across the four selected public repositories over the last 28 days"></picture>
+**[Open EpiTime](https://epitime.epita.it/)** · [Source code](https://github.com/alexistb2904/EpiTime) · [App Store](https://apps.apple.com/fr/app/epitime/id6822687222) · [Android & extensions](https://github.com/alexistb2904/EpiTime/releases)
 
-<sub>28 days of authored commits on public default branches only. The graph does not include private repositories or all GitHub contributions. Updated by GitHub Actions.</sub>
+### More of my work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://alexistb.com/">Portfolio</a></h3>
+      <p align="center"><a href="https://alexistb.com/"><img src="https://raw.githubusercontent.com/alexistb2904/portfolio-2026/main/public/logo.svg" width="70%" alt="Official ATB portfolio logo" /></a></p>
+      <p>My personal website and a place to experiment with web design, typography, motion and interactions. Built with Next.js, GSAP and Lenis.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>GSAP</code></p>
+      <p><a href="https://alexistb.com/"><strong>Visit website</strong></a> · <a href="https://github.com/alexistb2904/portfolio-2026">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://workshopressources.fr/">WorkshopRessources</a></h3>
+      <a href="https://workshopressources.fr/"><img src="https://raw.githubusercontent.com/alexistb2904/portfolio-2026/main/public/projects/ws1.png" width="100%" alt="WorkshopRessources homepage with community resource search and upload" /></a>
+      <p>A community platform where players can discover, download and share resources for Garry's Mod, NovaLife and Farming Simulator.</p>
+      <p>One of my longer-running web projects, with several iterations over the years.</p>
+      <p><a href="https://workshopressources.fr/"><strong>Visit website</strong></a> · <a href="https://github.com/alexistb2904/WorkshopRessourcesPHP">Early PHP version</a></p>
+    </td>
+  </tr>
+</table>
+
+[Browse all my public repositories](https://github.com/alexistb2904?tab=repositories)
+
+## Technologies I work with
+
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>TypeScript, JavaScript, Python, PHP, C, C#, Lua, Kotlin</td>
+  </tr>
+  <tr>
+    <td><strong>Web & mobile</strong></td>
+    <td>React, Next.js, Preact, React Native, Expo, Vite, Tailwind CSS</td>
+  </tr>
+  <tr>
+    <td><strong>Backend & data</strong></td>
+    <td>Node.js, Express, Slim, REST APIs, MySQL, MariaDB, Prisma</td>
+  </tr>
+  <tr>
+    <td><strong>Desktop</strong></td>
+    <td>Tauri, Python</td>
+  </tr>
+  <tr>
+    <td><strong>Infrastructure</strong></td>
+    <td>Linux, Docker, NGINX, Coolify, GitHub Actions</td>
+  </tr>
+  <tr>
+    <td><strong>Design & tooling</strong></td>
+    <td>Figma, Git, Storybook, VS Code</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,php,react,nextjs,tauri,nodejs,docker,linux,git,figma&perline=12" alt="TypeScript, JavaScript, Python, PHP, React, Next.js, Tauri, Node.js, Docker, Linux, Git and Figma" />
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=alexistb2904&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=ff7b72&amp;point=ff7b72&amp;area=true&amp;area_color=ff7b72&amp;hide_border=true&amp;hide_title=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexistb2904&amp;bg_color=ffffff&amp;color=24292f&amp;line=b42318&amp;point=b42318&amp;area=true&amp;area_color=b42318&amp;hide_border=true&amp;hide_title=true" width="100%" alt="Recent GitHub contribution activity" />
+  </picture>
+</p>
 
 <details>
-<summary>How this profile works</summary>
-
-The graphics are custom SVGs with light and dark variants. The header and activity chart use short CSS animations and honor reduced-motion preferences. A scheduled workflow fetches public repository data and regenerates the cards and chart. No personal access token or separate server is needed.
-
-Run `node scripts/render.mjs` to regenerate the graphics from the checked-in snapshot, or `node scripts/refresh.mjs` to fetch fresh data first.
-
+  <summary>Contribution streak</summary>
+  <br />
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=alexistb2904&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=ff7b72&amp;fire=ff7b72&amp;currStreakLabel=ff7b72" />
+      <img src="https://streak-stats.demolab.com?user=alexistb2904&amp;theme=default&amp;hide_border=true&amp;ring=b42318&amp;fire=b42318&amp;currStreakLabel=b42318" alt="GitHub contribution streak" />
+    </picture>
+  </p>
 </details>
+
+## Get in touch
+
+Want to contribute to one of my projects, report a bug or talk about something you're building? Feel free to reach out.
+
+[Portfolio](https://alexistb.com/) · [LinkedIn](https://www.linkedin.com/in/alexistb/) · [Email](mailto:alexistb2904@gmail.com)
