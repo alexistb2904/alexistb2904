@@ -31,7 +31,7 @@ I enjoy working across the whole application, from the interface to the API and 
 **Turn the screen on your desk into a custom control deck for your PC.**
 
 <a href="https://github.com/alexistb2904/DashHub">
-  <img src="https://raw.githubusercontent.com/alexistb2904/DashHub/main/market/demo/public/media/dashhub-film.webp" width="100%" alt="DashHub on a Google Nest Hub showing Discord, music and audio controls" />
+  <img src="https://github.com/alexistb2904/DashHub/raw/main/docs/media/showcase-android.webp" width="100%" alt="DashHub on a Google Nest Hub showing Discord, music and audio controls" />
 </a>
 
 I built DashHub to give the Google Nest Hub a new purpose. It also works on tablets, phones and other screens with a browser, without requiring an account. A visual editor lets you assemble widgets, create profiles and set up automations. You can control music, Discord, OBS, smart home devices and your PC, or follow AI coding agents and respond to permission requests from another screen.
